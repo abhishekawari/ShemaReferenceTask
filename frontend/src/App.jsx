@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000";
+const API = "https://shemareferencetask.onrender.com";
 
 function App() {
   const [name, setName] = useState("");
